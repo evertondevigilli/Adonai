@@ -40,7 +40,7 @@
         "deckRulesets": {
             "Adonai40Singleton": {
                 "general": {
-                    "min": 47,
+                    "min": 57,
                     "max": 57,
                     "maxPerCard": 1
                 },
